@@ -113,7 +113,11 @@ Agent will:
 
 ## 📷 Workflow Screenshot
 
-Add your workflow screenshot here.
+## 📷 Workflow Screenshot
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/sandhya-sp137/n8n_QA-AI-Agent/4987bf9e006da7b96798bb68321318edf22d69bd/Screenshot%202026-02-24%20224956.png" width="800"/>
+</p>
 
 ---
 
